@@ -1,0 +1,45 @@
+# Two independent H2 in-memory datasources.
+# DB_CLOSE_DELAY=-1 keeps each in-memory DB alive for the life of the JVM
+# (otherwise H2 wipes it the moment the first connection closes).
+app:
+  datasource:
+    internet:
+      url: jdbc:h2:mem:internet_db;DB_CLOSE_DELAY=-1
+      driver-class-name: org.h2.Driver
+      username: sa
+      password:
+    intranet:
+      url: jdbc:h2:mem:intranet_db;DB_CLOSE_DELAY=-1
+      driver-class-name: org.h2.Driver
+      username: sa
+      password:
+
+spring:
+  jpa:
+    open-in-view: false
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+      settings:
+        web-allow-others: false
+
+server:
+  port: 8081
+
+# --- Scheduled jobs ---
+# Production values (per the spec): sync every 5 minutes, auto-close daily.
+# For the demo these are shortened - see README.md "Speeding up the demo".
+sync:
+  cron: "0 */5 * * * *"       # every 5 minutes
+autoclose:
+  cron: "0 0 2 * * *"         # once a day at 02:00
+  reply-window-days: 7
+
+logging:
+  level:
+    com.council.appeals: INFO

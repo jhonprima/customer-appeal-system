@@ -1,0 +1,15 @@
+D:\MAGANG_APTIKMA_FOLD\MGG_FS_TEST\appeal-system\backend\src\main\java\com\council\appeals\seed\DemoDataSeeder.java
+D:\MAGANG_APTIKMA_FOLD\MGG_FS_TEST\appeal-system\backend\src\main\java\com\council\appeals\intranet\entity\IntranetAppeal.java
+D:\MAGANG_APTIKMA_FOLD\MGG_FS_TEST\appeal-system\backend\src\main\java\com\council\appeals\config\IntranetDataSourceConfig.java
+D:\MAGANG_APTIKMA_FOLD\MGG_FS_TEST\appeal-system\backend\src\main\java\com\council\appeals\job\AutoCloseJob.java
+D:\MAGANG_APTIKMA_FOLD\MGG_FS_TEST\appeal-system\backend\src\main\java\com\council\appeals\internet\entity\InternetAppeal.java
+D:\MAGANG_APTIKMA_FOLD\MGG_FS_TEST\appeal-system\backend\src\main\java\com\council\appeals\controller\StaffAppealController.java
+D:\MAGANG_APTIKMA_FOLD\MGG_FS_TEST\appeal-system\backend\src\main\java\com\council\appeals\config\WebConfig.java
+D:\MAGANG_APTIKMA_FOLD\MGG_FS_TEST\appeal-system\backend\src\main\java\com\council\appeals\controller\AppealSubmissionController.java
+D:\MAGANG_APTIKMA_FOLD\MGG_FS_TEST\appeal-system\backend\src\main\java\com\council\appeals\internet\repo\InternetAppealRepository.java
+D:\MAGANG_APTIKMA_FOLD\MGG_FS_TEST\appeal-system\backend\src\main\java\com\council\appeals\config\InternetDataSourceConfig.java
+D:\MAGANG_APTIKMA_FOLD\MGG_FS_TEST\appeal-system\backend\src\main\java\com\council\appeals\intranet\repo\IntranetAppealRepository.java
+D:\MAGANG_APTIKMA_FOLD\MGG_FS_TEST\appeal-system\backend\src\main\java\com\council\appeals\AppealsApplication.java
+D:\MAGANG_APTIKMA_FOLD\MGG_FS_TEST\appeal-system\backend\src\main\java\com\council\appeals\intranet\dto\AppealDtos.java
+D:\MAGANG_APTIKMA_FOLD\MGG_FS_TEST\appeal-system\backend\src\main\java\com\council\appeals\job\SyncJob.java
+D:\MAGANG_APTIKMA_FOLD\MGG_FS_TEST\appeal-system\backend\src\main\java\com\council\appeals\intranet\entity\AppealStatus.java

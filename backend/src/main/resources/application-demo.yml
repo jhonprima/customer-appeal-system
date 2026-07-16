@@ -1,0 +1,8 @@
+# Activate with: mvn spring-boot:run -Dspring-boot.run.profiles=demo
+# Speeds up both jobs so you can watch them work live instead of waiting
+# 5 minutes / 1 day. See README.md.
+sync:
+  cron: "*/30 * * * * *"   # every 30 seconds
+autoclose:
+  cron: "0 * * * * *"      # every 1 minute
+  reply-window-days: 7
